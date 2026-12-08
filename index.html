@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>عيادة د. أحمد الشريف · باطنة عامة - كفر الدوار</title>
+<title>عيادة د. أحمد الشريف · باطنة عامة - كفر الدوار · نسخة تجريبية</title>
 <meta name="description" content="عيادة د. أحمد الشريف، أخصائي الباطنة العامة بكفر الدوار. خدمات العيادة، المواعيد المتاحة، والحجز على واتساب.">
 <meta name="theme-color" content="#18b3d8">
 <meta property="og:title" content="عيادة د. أحمد الشريف · باطنة عامة">
@@ -29,7 +29,7 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:880px;margin:0 auto;padding:0 16px}
 
 /* topbar */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(245,251,252,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar{position:sticky;top:36px;z-index:40;background:rgba(245,251,252,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .topbar .wrap{display:flex;align-items:center;gap:10px;height:60px}
 .mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(140deg,var(--aqua),var(--aqua-dark));color:#fff;font-weight:800;display:grid;place-items:center;font-size:19px;flex:0 0 auto}
 .brand b{display:block;font-size:15px;line-height:1.25}
@@ -147,9 +147,14 @@ footer b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
 .reveal.in{opacity:1;transform:none}
 .toast{position:fixed;bottom:96px;left:50%;transform:translate(-50%,16px);background:#123039;color:#fff;font-size:12.5px;font-weight:600;padding:10px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s;z-index:60;max-width:88vw;text-align:center}
 .toast.is-on{opacity:1;transform:translate(-50%,0)}
+/* demo banner */
+.demo-bar{position:fixed;top:0;inset-inline:0;z-index:200;height:36px;display:flex;align-items:center;justify-content:center;gap:6px;background:#1b1b1f;color:#ffd54a;font-size:12.5px;font-weight:800;text-align:center;padding:0 10px;line-height:1.2;box-shadow:0 2px 12px rgba(0,0,0,.28)}
+.demo-bar b{color:#fff;font-weight:900}
+body{padding-top:36px}
 </style>
 </head>
 <body>
+<div class="demo-bar" role="note"><b>نسخة تجريبية</b> &middot; DEMO &middot; البيانات والأسعار والمواعيد للعرض فقط</div>
 
 <header class="topbar">
   <div class="wrap">
@@ -179,7 +184,7 @@ footer b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
       <span class="score">4.9</span>
       <span>
         <span class="stars">★★★★★</span>
-        <small>تقييمات المرضى · 38 تقييمًا</small>
+        <small>تقييم تجريبي · أرقام أمثلة للعرض</small>
       </span>
     </div>
     <div class="hero-cta">
@@ -218,9 +223,10 @@ footer b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
       <div class="slots" id="slots"></div>
       <div class="legend">
         <span><i class="dot free"></i> متاح</span>
-        <span><i class="dot taken"></i> محجوز</span>
+        <span><i class="dot taken"></i> محجوز (مثال)</span>
         <span><i class="dot sel"></i> اختيارك</span>
       </div>
+      <p class="mini-note" style="margin-top:8px">المواعيد اللي عليها &laquo;محجوز&raquo; بيانات تجريبية للعرض، مش حجوزات حقيقية.</p>
 
       <span class="lbl">الاسم</span>
       <input class="fld" id="fName" type="text" placeholder="الاسم بالكامل" autocomplete="name">
@@ -240,21 +246,21 @@ footer b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
   </section>
 
   <section class="reveal">
-    <h2 class="sec-title">تقييمات المرضى</h2>
-    <p class="sec-lead">آراء ناس حجزوا وزاروا العيادة.</p>
+    <h2 class="sec-title">تقييمات المرضى (أمثلة)</h2>
+    <p class="sec-lead">دي أمثلة توضيحية كتبناها للعرض، مش تقييمات مرضى حقيقيين.</p>
     <div class="rev-grid">
       <div class="rev">
-        <div class="who"><div class="av">م</div><div><b>محمود ع.</b><small>زيارة 24 نوفمبر</small></div></div>
+        <div class="who"><div class="av">م</div><div><b>محمود ع.</b><small>مثال · زيارة 24 نوفمبر</small></div></div>
         <div class="stars">★★★★★</div>
         <p>الدكتور سمع كل حاجة وشرح التحاليل واحدة واحدة، والميعاد كان مظبوط.</p>
       </div>
       <div class="rev">
-        <div class="who"><div class="av">ه</div><div><b>هبة ص.</b><small>زيارة 18 نوفمبر</small></div></div>
+        <div class="who"><div class="av">ه</div><div><b>هبة ص.</b><small>مثال · زيارة 18 نوفمبر</small></div></div>
         <div class="stars">★★★★★</div>
         <p>حجزت من الموبايل في دقيقة ووصلني تأكيد على واتساب. التعامل محترم والعيادة نضيفة.</p>
       </div>
       <div class="rev">
-        <div class="who"><div class="av">أ</div><div><b>أحمد ك.</b><small>زيارة 9 نوفمبر</small></div></div>
+        <div class="who"><div class="av">أ</div><div><b>أحمد ك.</b><small>مثال · زيارة 9 نوفمبر</small></div></div>
         <div class="stars">★★★★☆</div>
         <p>دكتور بيسأل على التفاصيل، والعنوان واضح على الخريطة.</p>
       </div>
